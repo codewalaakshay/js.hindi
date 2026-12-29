@@ -5,11 +5,11 @@
 
 // Data Types define what kind of data a variable stores.
 
-let name = "Akshay";
+let fullname = "Akshay";
 let age = 24;
 let isStudent = true;
 
-console.log(name);
+console.log(fullname);
 console.log(age);
 console.log(isStudent);
 
@@ -82,7 +82,7 @@ greet();
 // ===================== typeof Operator =====================
 
 // typeof is used to check the data type of a value.
-console.log(typeof name);      // "string"
+console.log(typeof fullname);  // "string"
 console.log(typeof age);       // "number"
 console.log(typeof isStudent); // "boolean"
 
