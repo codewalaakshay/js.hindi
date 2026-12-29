@@ -79,6 +79,57 @@ function greet() {
 greet();
 
 
+// ===================== Stack and Heap Memory =====================
+
+// Stack and Heap are memory areas used internally by JavaScript engines.
+// JavaScript language directly stack vs heap implementation define nahi karta,
+// lekin memory handling ko generally is tarah samajhte hain:
+
+// Stack:
+// - Primitive values ke liye conceptually fast, small memory area
+// - Primitive values: String, Number, Boolean, Undefined, Null, BigInt, Symbol
+// - Primitive value assign/print karne par value copy hoti hai
+
+let stackValueA = 10;
+let stackValueB = stackValueA;
+stackValueB = 20;
+
+console.log(stackValueA); // 10
+console.log(stackValueB); // 20
+
+
+// Heap:
+// - Objects, Arrays aur Functions ke liye dynamic memory area
+// - Variable heap object ka actual value nahi, uska reference/address store karta hai
+// - Ek hi object ko multiple variables reference kar sakte hain
+
+let user1 = { name: "Akshay" };
+let user2 = user1;
+
+user2.name = "Rahul";
+
+console.log(user1.name); // Rahul
+console.log(user2.name); // Rahul
+
+
+// Array reference example
+let colors1 = ["Red", "Blue"];
+let colors2 = colors1;
+colors2.push("Green");
+
+console.log(colors1); // ["Red", "Blue", "Green"]
+console.log(colors2); // ["Red", "Blue", "Green"]
+
+
+// Main Difference:
+// Primitive  -> Value copy hoti hai
+// Non-primitive -> Reference/address share hota hai
+
+// Variable me copy aur reference ke beech difference:
+// let newArray = oldArray;         -> Same array ka reference
+// let newArray = [...oldArray];    -> Nayi array copy
+
+
 // ===================== typeof Operator =====================
 
 // typeof is used to check the data type of a value.
