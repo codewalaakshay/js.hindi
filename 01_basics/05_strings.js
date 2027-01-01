@@ -205,3 +205,129 @@ console.log(immutableText); // Hello
 let practiceGreeting = "Hello";
 practiceGreeting = practiceGreeting + " World";
 console.log(practiceGreeting); // Hello World
+
+
+// ===================== JavaScript Strings: Remaining Methods =====================
+
+// 1. concat() - Do ya zyada strings ko join karta hai.
+let remainingFirstName = "Akshay";
+let remainingLastName = "Kumar";
+console.log(remainingFirstName.concat(" ", remainingLastName)); // Akshay Kumar
+
+
+// 2. substring() - Start aur end indexes ke beech ka hissa nikaalta hai.
+let remainingLanguage = "JavaScript";
+console.log(remainingLanguage.substring(0, 4)); // Java
+console.log(remainingLanguage.substring(4, 10)); // Script
+// Note: Negative indexes ko substring() 0 treat karta hai.
+
+
+// 3. replaceAll() - Saare matching values ko replace karta hai.
+let remainingFruits = "Java Java Java";
+console.log(remainingFruits.replaceAll("Java", "Python")); // Python Python Python
+
+
+// 4. startsWith() - Check karta hai ki string specific text se start hoti hai ya nahi.
+let remainingText = "JavaScript";
+console.log(remainingText.startsWith("Java")); // true
+console.log(remainingText.startsWith("Script")); // false
+
+
+// 5. endsWith() - Check karta hai ki string specific text par end hoti hai ya nahi.
+console.log(remainingText.endsWith("Script")); // true
+console.log(remainingText.endsWith("Java")); // false
+
+
+// 6. split() - String ko diye gaye separator ke basis par array mein todta hai.
+let fruitsList = "Apple,Banana,Mango";
+console.log(fruitsList.split(",")); // ["Apple", "Banana", "Mango"]
+
+
+// 7. repeat() - String ko specified number of times repeat karta hai.
+let repeatText = "Hello ";
+console.log(repeatText.repeat(3)); // Hello Hello Hello
+
+
+// 8. padStart() - Target length tak characters beginning mein add karta hai.
+let paddedNumber = "5";
+console.log(paddedNumber.padStart(3, "0")); // 005
+
+
+// 9. padEnd() - Target length tak characters end mein add karta hai.
+console.log(paddedNumber.padEnd(3, "0")); // 500
+
+
+// ===================== Important Differences =====================
+
+// slice() -> Negative indexes support karta hai.
+// substring() -> Negative values ko 0 treat karta hai.
+// replace() -> Default mein sirf first match replace karta hai.
+// replaceAll() -> Saare matching values replace karta hai.
+// split() -> String ko array mein convert karta hai.
+// includes() -> true/false return karta hai.
+// indexOf() -> Position ya -1 return karta hai.
+
+// - slice() aur substring() dono string ka part nikaalte hain.
+// - replace() aur replaceAll() original string ko modify nahi karte.
+// - split(",") comma ke basis par string ko todta hai.
+// - padStart() aur padEnd() target length achieve hone tak characters add karte hain.
+
+
+// ===================== Practice Questions: Remaining Methods =====================
+
+// Q1. concat()
+let q1First = "Hello";
+let q1Last = "World";
+console.log(q1First.concat(" ", q1Last)); // Hello World
+
+// Q2. substring()
+let q2Text = "JavaScript";
+console.log(q2Text.substring(4, 10)); // Script
+
+// Q3. replaceAll()
+let q3Text = "Apple Apple Apple";
+console.log(q3Text.replaceAll("Apple", "Mango")); // Mango Mango Mango
+
+// Q4. startsWith()
+let q4Text = "JavaScript";
+console.log(q4Text.startsWith("Java")); // true
+
+// Q5. endsWith()
+let q5Text = "Akshay Kumar";
+console.log(q5Text.endsWith("Kumar")); // true
+
+// Q6. split()
+let q6Text = "Red,Green,Blue";
+console.log(q6Text.split(",")); // ["Red", "Green", "Blue"]
+
+// Q7. repeat()
+let q7Text = "Hello ";
+console.log(q7Text.repeat(4)); // Hello Hello Hello Hello
+
+// Q8. padStart()
+let q8Text = "25";
+console.log(q8Text.padStart(5, "0")); // 00025
+
+// Q9. padEnd()
+let q9Text = "JS";
+console.log(q9Text.padEnd(5, "*")); // JS***
+
+// Q10. Mixed Practice
+let nameToPractice = "Akshay Kumar";
+console.log(nameToPractice.startsWith("Akshay")); // true
+console.log(nameToPractice.endsWith("Kumar")); // true
+console.log(nameToPractice.replace("Kumar", "Singh")); // Akshay Singh
+console.log(nameToPractice.length); // 12
+
+
+// ===================== Quick Revision =====================
+
+// concat()     -> Strings join karta hai
+// substring()  -> String ka hissa nikaalta hai
+// replaceAll() -> Saare matching values replace karta hai
+// startsWith() -> Starting text check karta hai
+// endsWith()   -> Ending text check karta hai
+// split()      -> String ko Array mein convert karta hai
+// repeat()     -> String ko repeat karta hai
+// padStart()   -> Start mein characters add karta hai
+// padEnd()     -> End mein characters add karta hai
